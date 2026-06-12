@@ -1,0 +1,99 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" Width="800" Height="500"
+        WindowStartupLocation="CenterScreen"
+        CanResize="False"
+        x:Class="Prova.MainWindow"
+        Title="Gerador de Comandos">
+
+
+    <Grid Background="#111827">
+        <TabControl>
+        <TabItem Header="Comando">
+    
+        
+        <Border Background="#1F2937" 
+                BorderBrush="#374151" 
+                BorderThickness="1"
+                CornerRadius="12" 
+                Width="550"
+                HorizontalAlignment="Center" 
+                VerticalAlignment="Center"
+                Padding="30,40">
+            
+            <StackPanel Spacing="30">
+                
+                <TextBlock Text="⚡" 
+                           FontSize="40" 
+                           HorizontalAlignment="Center"/>
+                
+                <TextBlock 
+                    Text="Clique no botão abaixo três vezes e gere um comando a cada interação."
+                    HorizontalAlignment="Center"
+                    TextAlignment="Center"
+                    TextWrapping="Wrap"
+                    Foreground="#F3F4F6" 
+                    FontSize="22"
+                    FontWeight="Medium"
+                    LineHeight="32"/>
+                
+                <Button Click="Btn_BotaoClicado"
+                    Content="Gerar Comando"
+                    HorizontalAlignment="Center"
+                    HorizontalContentAlignment="Center"
+                    VerticalContentAlignment="Center"
+                    Foreground="White"
+                    Background="#10B981"
+                    FontSize="18"
+                    FontWeight="Bold"
+                    Height="50"
+                    Width="220"
+                    CornerRadius="8">
+                    
+                    <Button.Cursor>
+                        <Cursor>Hand</Cursor>
+                    </Button.Cursor>
+                </Button>
+                
+            </StackPanel>
+        </Border>
+        </TabItem>
+        <TabItem Header="Visualizar Registro">
+    <Border Background="#1F2937" 
+            BorderBrush="#374151" 
+            BorderThickness="1"
+            CornerRadius="12" 
+            Width="550"
+            HorizontalAlignment="Center" 
+            VerticalAlignment="Center"
+            Padding="30,40">
+        
+        <StackPanel Spacing="15">
+            <TextBlock Text="Histórico do Banco" 
+                       Foreground="White" 
+                       FontSize="20" 
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center"/>
+            
+            <ListBox x:Name="ListaRegistros" 
+                     Height="220" 
+                     Background="#111827" 
+                     Foreground="White"
+                     CornerRadius="8"
+                     Padding="10"/>
+            
+            <Button Click="Btn_CarregarRegistros"
+                    Content="Atualizar Lista"
+                    HorizontalAlignment="Center"
+                    Background="#3B82F6"
+                    Foreground="White"
+                    Width="150"
+                    HorizontalContentAlignment="Center"/>
+        </StackPanel>
+    </Border>
+</TabItem>
+</TabControl>
+    </Grid>
+</Window>
